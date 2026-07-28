@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XRP Vault – Frequently Asked Questions</title>
+    <meta name="description" content="Find answers to common questions about buying XRP with XRP Vault. Payments, delivery, security, and more." />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/faq.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ==========================================================
+        NAVIGATION
+        ========================================================== -->
+        <nav>
+            <a href="index.html" class="logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" />
+                    <path d="M7 11V7a5 5 0 0110 0v4" stroke="currentColor" />
+                </svg>
+                <span class="logo-text">XRP<span class="logo-highlight">Vault</span></span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                 <li><a href="about.html" >About-us</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="faq.html" class="active">FAQ</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="index.html#buy" class="nav-cta">Buy XRP</a></li>
+            </ul>
+        </nav>
+
+        <!-- ==========================================================
+        PAGE HERO
+        ========================================================== -->
+        <section class="page-hero">
+            <span class="section-tag">❓ Got Questions?</span>
+            <h1>Frequently Asked <span class="gradient-text">Questions</span></h1>
+            <p>Find answers to the most common questions about buying XRP with XRP Vault.</p>
+        </section>
+
+        <!-- ==========================================================
+        SEARCH
+        ========================================================== -->
+        <div class="faq-search">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="faqSearch" placeholder="Search questions..." />
+        </div>
+
+        <!-- ==========================================================
+        FAQ ACCORDION
+        ========================================================== -->
+        <section class="faq-section" id="faqContainer">
+
+            <!-- ====== GENERAL ====== -->
+            <div class="faq-category" data-category="general">
+                <h2>📌 General Questions</h2>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>What is XRP Vault?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            <strong>XRP Vault</strong> is a secure, trusted platform for buying XRP. We offer a simple, transparent process where you pay with <strong>USDT (BEP-20)</strong> and we deliver XRP directly to your wallet within 24 hours. We're not an exchange — we're your trusted gateway to XRP.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Is XRP Vault legitimate and safe?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            Yes! We use a <strong>non-custodial payment model</strong> — payments go directly to our Trust Wallet, and we manually verify each transaction. We've processed over <strong>$2.4M+</strong> in transactions for customers in <strong>50+ countries</strong>. We're committed to transparency, security, and fast delivery.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>How long does it take to receive my XRP?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            We deliver XRP to your wallet within <strong>24 hours</strong> of payment confirmation. In most cases, we send it <strong>much sooner</strong> — often within a few hours. You'll receive an email confirmation with the transaction ID once it's sent.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ====== PAYMENTS ====== -->
+            <div class="faq-category" data-category="payments">
+                <h2>💳 Payments &amp; Billing</h2>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>What payment methods do you accept?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            We accept <strong>USDT (BEP-20)</strong> payments directly to our Trust Wallet. You can send USDT from any wallet that supports the <strong>BEP-20 (BSC)</strong> network. We don't accept credit/debit cards directly — this helps us keep fees low and deliver XRP faster.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Are there any hidden fees?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            <strong>No hidden fees.</strong> The price you see on our site is the price you pay. You'll only pay the standard BEP-20 network fee (usually less than $1) when sending USDT. We believe in full transparency — no surprises.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>What if my payment is declined or fails?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            Since we use crypto payments, there's no "declined" like with cards. If you send the wrong amount or use the wrong network, we'll contact you to resolve it. Always double-check the <strong>wallet address</strong>, <strong>network (BEP-20)</strong>, and <strong>exact amount</strong> before sending.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ====== WALLET & DELIVERY ====== -->
+            <div class="faq-category" data-category="wallet">
+                <h2>📤 Wallet &amp; Delivery</h2>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>What if I enter the wrong XRP wallet address?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            <strong>⚠️ Blockchain transactions cannot be reversed.</strong> If you enter an incorrect wallet address on our form, we cannot recover your XRP. Please <strong>double-check your address carefully</strong> before submitting your order. We show a warning on the form to remind you.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Which XRP wallet should I use?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            You can use any wallet that supports XRP. Popular options include:
+                            <br /><br />
+                            • <strong>Xaman</strong> (formerly Toast Wallet) — great for mobile users<br />
+                            • <strong>Ledger</strong> — hardware wallet for maximum security<br />
+                            • <strong>Trust Wallet</strong> — mobile and browser extension<br />
+                            • <strong>Exchanges</strong> — you can also use wallet addresses from exchanges like Coinbase or Kraken
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>How will I know when my XRP is sent?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            We'll send you an <strong>email confirmation</strong> with the transaction ID (TXID) once your XRP is sent. You can use the TXID to track the transaction on the XRP Ledger explorer. You'll also receive a confirmation when we're processing your order.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ====== ORDER & SUPPORT ====== -->
+            <div class="faq-category" data-category="order">
+                <h2>📋 Orders &amp; Support</h2>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Can I cancel my order?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            Once you've sent the USDT payment, we cannot cancel or refund the transaction. If you haven't received your XRP within <strong>24 hours</strong>, please <a href="support.html">contact our support team</a> and we'll investigate immediately.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>How do I contact support?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            You can reach us in two ways:
+                            <br /><br />
+                            • <strong>Email:</strong> <a href="mailto:support@xrpvault.com">support@xrpvault.com</a><br />
+                            • <strong>Support Form:</strong> Visit our <a href="support.html">Support page</a> and fill out the contact form
+                            <br /><br />
+                            We respond to all inquiries within <strong>24 hours</strong>.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Can I buy XRP from outside the US?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            Yes! XRP Vault serves customers in <strong>50+ countries</strong> worldwide. Since we accept USDT (BEP-20) payments, anyone with a crypto wallet can buy from us, regardless of their location. No banking restrictions, no borders.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NEW: USDT Payment Question -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>Why do I need to pay with USDT?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            We use USDT (a stablecoin pegged to the US dollar) to keep your payment value stable and avoid the high fees and delays of card payments. This allows us to deliver XRP to you <strong>faster</strong> and at a <strong>lower cost</strong>. USDT via BEP-20 is fast, cheap, and globally accessible.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NEW: Network Warning Question -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>What happens if I send USDT on the wrong network?</span>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="inner">
+                            <strong>⚠️ Sending on the wrong network will result in permanent loss of funds.</strong> We only accept <strong>USDT on the BEP-20 (BSC) network</strong>. If you send via ERC-20, TRC-20, or any other network, we cannot recover your funds. Always double-check the network before confirming your transaction.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==========================================================
+            NO RESULTS MESSAGE
+            ========================================================== -->
+            <div class="no-results" id="noResults">
+                <p>🤔 No questions found matching your search.</p>
+                <p style="font-size: 0.9rem; margin-top: 4px;">Try a different keyword or <a href="support.html">contact support</a>.</p>
+            </div>
+
+        </section>
+
+        <!-- ==========================================================
+        CTA SECTION
+        ========================================================== -->
+        <section class="cta-section">
+            <h2>Still Have Questions?</h2>
+            <p>We're here to help. Reach out to our support team anytime.</p>
+            <div class="btn-group">
+                <a href="support.html" class="btn-primary">
+                    Contact Support
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="index.html#buy" class="btn-secondary">
+                    Buy XRP Now
+                </a>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+        FOOTER
+        ========================================================== -->
+        <footer>
+            <span>© 2026 XRP Vault. All rights reserved.</span>
+            <div>
+                      <a href="/Terms&Conditions.html">Terms of service</a>
+                <a href="/privacy.html">Privacy Policy</a>
+                <a href="support.html">Support</a>
+                 <a href="/cookies.html">Cookie Policy</a>
+                  <a href="/Riskdisclaimer.html">Risk Disclaimer</a>
+            </div>
+        </footer>
+
+    </div>
+
+<script src="/java/faq.js"></script>
+
+
+</body>
+</html>

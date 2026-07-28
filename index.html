@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XRP Vault – Buy XRP Securely & Instantly</title>
+    <meta name="description" content="Buy XRP with confidence. Fast, secure delivery straight to your wallet. Trusted by crypto enthusiasts worldwide." />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+        /* ============================================================
+                   RESET & BASE
+                   ============================================================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #080b17;
+            color: #e8edf5;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ============================================================
+                   BUTTONS
+                   ============================================================ */
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 36px;
+            background: linear-gradient(135deg, #0066ff, #00ccff);
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 24px rgba(0, 102, 255, 0.35);
+            text-decoration: none;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 40px rgba(0, 102, 255, 0.5);
+        }
+
+        .btn-primary svg {
+            width: 20px;
+            height: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .btn-primary:hover svg {
+            transform: translateX(4px);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            padding: 14px 36px;
+            background: rgba(255, 255, 255, 0.05);
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* ============================================================
+                   NAVIGATION
+                   ============================================================ */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .logo svg {
+            flex-shrink: 0;
+        }
+
+        .logo-text {
+            color: #ffffff;
+        }
+
+        .logo-highlight {
+            background: linear-gradient(135deg, #0066ff, #00ccff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #94a3b8;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: #ffffff;
+        }
+
+        .nav-links a.active {
+            color: #ffffff;
+        }
+
+        .nav-links a.active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(135deg, #0066ff, #00ccff);
+            border-radius: 2px;
+        }
+
+        .nav-cta {
+            background: rgba(255, 255, 255, 0.06);
+            padding: 8px 20px;
+            border-radius: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            font-weight: 600;
+            color: #ffffff !important;
+        }
+
+        .nav-cta:hover {
+            background: rgba(0, 102, 255, 0.15);
+            border-color: rgba(0, 102, 255, 0.3);
+        }
+
+        /* ============================================================
+                   HERO
+                   ============================================================ */
+        .hero {
+            text-align: center;
+            padding: 60px 0 50px;
+        }
+
+        .trust-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(74, 222, 128, 0.08);
+            border: 1px solid rgba(74, 222, 128, 0.12);
+            padding: 6px 16px 6px 10px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #4ade80;
+            margin-bottom: 28px;
+        }
+
+        .badge-dot {
+            width: 8px;
+            height: 8px;
+            background: #4ade80;
+            border-radius: 50%;
+            display: inline-block;
+            animation: pulse-dot 2s infinite;
+        }
+
+        @keyframes pulse-dot {
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.4;
+                transform: scale(0.7);
+            }
+        }
+
+        .hero h1 {
+            font-size: 3.8rem;
+            font-weight: 800;
+            line-height: 1.08;
+            margin-bottom: 16px;
+            letter-spacing: -1px;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #0066ff, #00ccff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-text {
+            color: #d4a843;
+        }
+
+        .subtitle {
+            font-size: 1.15rem;
+            color: #94a3b8;
+            max-width: 520px;
+            margin: 0 auto 36px;
+            line-height: 1.7;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 44px;
+        }
+
+        .trust-signals {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 32px;
+            padding: 16px 36px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 60px;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            max-width: 500px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+
+        .signal-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .signal-number {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .signal-label {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #64748b;
+        }
+
+        .signal-divider {
+            width: 1px;
+            height: 30px;
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        /* ============================================================
+                   BUY SECTION
+                   ============================================================ */
+        .buy-section {
+            padding: 40px 0 60px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 36px;
+        }
+
+        .section-tag {
+            display: inline-block;
+            background: rgba(0, 102, 255, 0.1);
+            color: #00ccff;
+            padding: 4px 16px;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .section-header h2 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .section-header p {
+            color: #94a3b8;
+            max-width: 480px;
+            margin: 0 auto;
+        }
+
+        .buy-card {
+            max-width: 560px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 24px;
+            padding: 32px;
+            backdrop-filter: blur(10px);
+            transition: border-color 0.3s ease;
+        }
+
+        .buy-card:hover {
+            border-color: rgba(0, 102, 255, 0.2);
+        }
+
+        /* Price Ticker */
+        .price-ticker {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 14px 20px;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 16px;
+            margin-bottom: 28px;
+            flex-wrap: wrap;
+        }
+
+        .price-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .price-label {
+            font-size: 0.6rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #64748b;
+        }
+
+        .price-value {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .price-change {
+            font-size: 0.7rem;
+            font-weight: 600;
+        }
+
+        .price-change.positive {
+            color: #4ade80;
+        }
+
+        .price-divider {
+            width: 1px;
+            height: 30px;
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        /* Form */
+        .buy-form {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .form-group label {
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: #94a3b8;
+        }
+
+        .input-wrapper {
+            display: flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .input-wrapper:focus-within {
+            border-color: #0066ff;
+            box-shadow: 0 0 0 4px rgba(0, 102, 255, 0.1);
+        }
+
+        .input-icon {
+            padding: 0 10px 0 16px;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        .input-wrapper input {
+            flex: 1;
+            padding: 13px 0;
+            background: transparent;
+            border: none;
+            color: #ffffff;
+            font-size: 1rem;
+            font-family: inherit;
+            outline: none;
+        }
+
+        .input-wrapper input::placeholder {
+            color: #475569;
+        }
+
+        .input-suffix {
+            padding: 0 16px 0 0;
+            color: #64748b;
+            font-size: 0.85rem;
+        }
+
+        .input-hint {
+            font-size: 0.72rem;
+            color: #64748b;
+        }
+
+        .input-hint.warning {
+            color: #fbbf24;
+        }
+
+        .btn-submit {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 16px;
+            background: linear-gradient(135deg, #0066ff, #00ccff);
+            color: #fff;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 4px;
+            text-decoration: none;
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(0, 102, 255, 0.35);
+        }
+
+        .btn-submit:active {
+            transform: translateY(0);
+        }
+
+        .btn-submit svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .form-footer {
+            text-align: center;
+            font-size: 0.78rem;
+            color: #64748b;
+            margin-top: 4px;
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 6px;
+        }
+
+        .trust-badge-item {
+            font-size: 0.75rem;
+            color: #64748b;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        /* ============================================================
+                   HOW IT WORKS (Summary)
+                   ============================================================ */
+        .how-section {
+            padding: 40px 0 60px;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .step-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 28px 20px 24px;
+            text-align: center;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .step-card:hover {
+            border-color: rgba(0, 102, 255, 0.2);
+            transform: translateY(-4px);
+        }
+
+        .step-number {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 28px;
+            height: 28px;
+            background: linear-gradient(135deg, #0066ff, #00ccff);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .step-icon {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .step-card h4 {
+            font-size: 1.05rem;
+            margin-bottom: 4px;
+        }
+
+        .step-card p {
+            color: #94a3b8;
+            font-size: 0.85rem;
+            line-height: 1.5;
+        }
+
+        /* ============================================================
+                   CANCEL MESSAGE
+                   ============================================================ */
+        .cancel-message {
+            display: none;
+            background: rgba(255, 0, 0, 0.06);
+            border: 1px solid rgba(255, 0, 0, 0.12);
+            padding: 14px 20px;
+            border-radius: 12px;
+            margin: 20px 0 0;
+            text-align: center;
+            color: #f87171;
+            font-size: 0.9rem;
+        }
+
+        .cancel-message.show {
+            display: block;
+        }
+
+        /* ============================================================
+                   FOOTER
+                   ============================================================ */
+        footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
+            padding: 24px 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 0.82rem;
+            color: #64748b;
+        }
+
+        footer a {
+            color: #64748b;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: color 0.2s;
+        }
+
+        footer a:hover {
+            color: #ffffff;
+        }
+
+        /* ============================================================
+                   RESPONSIVE
+                   ============================================================ */
+        @media (max-width: 900px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+
+            .steps-grid {
+                grid-template-columns: 1fr 1fr;
+                max-width: 500px;
+            }
+        }
+
+        @media (max-width: 700px) {
+            nav {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .nav-links {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .trust-signals {
+                gap: 16px;
+                padding: 14px 20px;
+                border-radius: 40px;
+            }
+
+            .signal-number {
+                font-size: 1.1rem;
+            }
+
+            .price-ticker {
+                gap: 12px;
+                padding: 12px 14px;
+            }
+
+            .price-divider {
+                display: none;
+            }
+
+            .steps-grid {
+                grid-template-columns: 1fr;
+                max-width: 360px;
+            }
+
+            .buy-card {
+                padding: 20px;
+            }
+
+            footer {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            footer a {
+                margin: 0 10px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                padding: 12px 24px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ==========================================================
+        NAVIGATION
+        ========================================================== -->
+        <nav>
+            <a href="index.html" class="logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" />
+                    <path d="M7 11V7a5 5 0 0110 0v4" stroke="currentColor" />
+                </svg>
+                <span class="logo-text">XRP<span class="logo-highlight">Vault</span></span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                 <li><a href="about.html">About-us</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                  <li><a href="faq.html">FAQ</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="#buy" class="nav-cta">Buy XRP</a></li>
+            </ul>
+        </nav>
+
+        <!-- ==========================================================
+        CANCEL MESSAGE (shows if user cancels payment)
+        ========================================================== -->
+        <div id="cancelMessage" class="cancel-message">
+            ⚠️ Your payment was cancelled. No charges were made. Ready to try again?
+        </div>
+
+        <!-- ==========================================================
+        HERO SECTION
+        ========================================================== -->
+        <section class="hero">
+            <div class="trust-badge">
+                <span class="badge-dot"></span>
+                Secure · Trusted · Delivered
+            </div>
+
+            <h1>
+                Buy <span class="gradient-text">XRP</span> with<br />
+                <span class="gold-text">Vault</span>-Grade Security
+            </h1>
+
+            <p class="subtitle">
+                Fast, secure, and delivered straight to your wallet.
+                <span class="gold-text">XRP Vault</span> — your trusted gateway.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#buy" class="btn-primary">
+                    Buy XRP Now
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="how-it-works.html" class="btn-secondary">
+                    How It Works
+                </a>
+            </div>
+
+            <div class="trust-signals">
+                <div class="signal-item">
+                    <span class="signal-number">50+</span>
+                    <span class="signal-label">Countries</span>
+                </div>
+                <div class="signal-divider"></div>
+                <div class="signal-item">
+                    <span class="signal-number">$2.4M+</span>
+                    <span class="signal-label">Processed</span>
+                </div>
+                <div class="signal-divider"></div>
+                <div class="signal-item">
+                    <span class="signal-number">4.9★</span>
+                    <span class="signal-label">User Rating</span>
+                </div>
+            </div>
+        </section>
+<!-- Right: Visual / Illustration -->
+            <div class="hero-visual">
+                <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Glow background -->
+                    <circle cx="150" cy="150" r="140" fill="url(#glow)" opacity="0.3" />
+                    <circle cx="150" cy="150" r="100" fill="url(#glow2)" opacity="0.2" />
+
+                    <!-- Shield / Vault symbol -->
+                    <path d="M150 40 L220 80 L220 160 C220 220 190 260 150 280 C110 260 80 220 80 160 L80 80 L150 40Z" fill="url(#shieldGrad)" stroke="#0066ff" stroke-width="2" opacity="0.9" />
+                    <path d="M150 60 L200 90 L200 155 C200 200 180 235 150 250 C120 235 100 200 100 155 L100 90 L150 60Z" fill="url(#shieldInner)" stroke="#00ccff" stroke-width="1.5" opacity="0.8" />
+
+                    <!-- Lock icon inside shield -->
+                    <rect x="130" y="125" width="40" height="30" rx="4" fill="#0066ff" opacity="0.9" />
+                    <path d="M140 125 V115 C140 107 150 100 150 100 C150 100 160 107 160 115 V125" stroke="#00ccff" stroke-width="3" fill="none" />
+
+                    <!-- XRP text inside shield -->
+                    <text x="150" y="175" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#ffffff" opacity="0.9">XRP</text>
+                    <text x="150" y="195" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="500" fill="#94a3b8" opacity="0.8">VAULT</text>
+
+                    <!-- Decorative dots -->
+                    <circle cx="100" cy="70" r="4" fill="#0066ff" opacity="0.4" />
+                    <circle cx="200" cy="70" r="4" fill="#0066ff" opacity="0.4" />
+                    <circle cx="80" cy="120" r="3" fill="#00ccff" opacity="0.3" />
+                    <circle cx="220" cy="120" r="3" fill="#00ccff" opacity="0.3" />
+                    <circle cx="150" cy="30" r="3" fill="#00ccff" opacity="0.4" />
+
+                    <!-- Gradients -->
+                    <defs>
+                        <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#0066ff" stop-opacity="0.6" />
+                            <stop offset="100%" stop-color="#0066ff" stop-opacity="0" />
+                        </radialGradient>
+                        <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#00ccff" stop-opacity="0.4" />
+                            <stop offset="100%" stop-color="#00ccff" stop-opacity="0" />
+                        </radialGradient>
+                        <linearGradient id="shieldGrad" x1="80" y1="40" x2="220" y2="280">
+                            <stop offset="0%" stop-color="#0a1628" />
+                            <stop offset="100%" stop-color="#132240" />
+                        </linearGradient>
+                        <linearGradient id="shieldInner" x1="100" y1="60" x2="200" y2="250">
+                            <stop offset="0%" stop-color="#1a2a4a" />
+                            <stop offset="100%" stop-color="#0a1628" />
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Animated ring -->
+                    <circle cx="150" cy="150" r="120" stroke="url(#ringGrad)" stroke-width="1.5" stroke-dasharray="8 8" opacity="0.3">
+                        <animate attributeName="stroke-dashoffset" from="0" to="360" dur="10s" repeatCount="indefinite" />
+                    </circle>
+                    <circle cx="150" cy="150" r="135" stroke="url(#ringGrad)" stroke-width="0.8" stroke-dasharray="4 12" opacity="0.2">
+                        <animate attributeName="stroke-dashoffset" from="0" to="-360" dur="15s" repeatCount="indefinite" />
+                    </circle>
+                    <defs>
+                        <linearGradient id="ringGrad" x1="0" y1="0" x2="300" y2="300">
+                            <stop offset="0%" stop-color="#0066ff" />
+                            <stop offset="50%" stop-color="#00ccff" />
+                            <stop offset="100%" stop-color="#0066ff" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+
+        </section>
+        <!-- ==========================================================
+        BUY SECTION
+        ========================================================== -->
+        <section id="buy" class="buy-section">
+            <div class="section-header">
+                <span class="section-tag">💰 Buy XRP</span>
+                <h2>Get Your XRP in Minutes</h2>
+                <p>Enter the amount you want to buy and your wallet address. We'll handle the rest.</p>
+            </div>
+
+            <div class="buy-card">
+
+                <!-- Live Price Ticker -->
+                <div class="price-ticker">
+                    <div class="price-item">
+                        <span class="price-label">XRP Price</span>
+                        <span class="price-value" id="xrpPrice">$0.48</span>
+                        <span class="price-change positive" id="priceChange">+2.4%</span>
+                    </div>
+                    <div class="price-divider"></div>
+                    <div class="price-item">
+                        <span class="price-label">You Pay</span>
+                        <span class="price-value" id="youPay">$100.00</span>
+                    </div>
+                    <div class="price-divider"></div>
+                    <div class="price-item">
+                        <span class="price-label">You Receive</span>
+                        <span class="price-value" id="youReceive">208.33 XRP</span>
+                    </div>
+                </div>
+
+                <!-- Buy Form -->
+                <form id="buyForm" class="buy-form">
+
+                    <div class="form-group">
+                        <label for="amount">Amount (USD)</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">$</span>
+                            <input type="number" id="amount" value="100" min="10" max="10000" step="10" required />
+                            <span class="input-suffix">USD</span>
+                        </div>
+                        <span class="input-hint">Minimum $10 · Maximum $10,000</span>
+                    </div>
+
+                    <div class="form-group">
+    <label for="wallet">Your XRP Wallet Address</label>
+    <div class="input-wrapper">
+        <span class="input-icon">📤</span>
+        <input type="text" id="wallet" placeholder="rMx... or X..." required />
+    </div>
+    <span class="input-hint warning" id="walletWarning" style="display:none;">
+        ⚠️ Double-check your address. Transactions cannot be reversed.
+    </span>
+</div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email Address</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">✉️</span>
+                            <input type="email" id="email" placeholder="you@example.com" required />
+                        </div>
+                        <span class="input-hint">We'll send you a confirmation once XRP is sent.</span>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        <span>Buy XRP Now</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+
+                    <div class="form-footer">
+                        📤 Pay with USDT (BEP-20) · Manual verification within 24 hours
+                    </div>
+
+                    <div class="trust-badges">
+                        <span class="trust-badge-item">🔒 256-bit SSL</span>
+                        <span class="trust-badge-item">📤 USDT BEP-20</span>
+                        <span class="trust-badge-item">📋 100% Transparent</span>
+                    </div>
+
+                </form>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+        HOW IT WORKS (Summary)
+        ========================================================== -->
+        <section class="how-section">
+            <div class="section-header">
+                <span class="section-tag">📋 How It Works</span>
+                <h2>Buy XRP in 4 Simple Steps</h2>
+                <p>Everything is transparent, secure, and delivered right to your wallet.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <span class="step-icon">📝</span>
+                    <h4>Place Your Order</h4>
+                    <p>Enter the amount you want to buy and your XRP wallet address.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <span class="step-icon">🧾</span>
+                    <h4>Get Your Invoice</h4>
+                    <p>Review your invoice with our USDT wallet address and QR code.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <span class="step-icon">📤</span>
+                    <h4>Send USDT Payment</h4>
+                    <p>Send USDT via BEP-20 to our wallet. We'll verify your payment.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <span class="step-icon">✅</span>
+                    <h4>Receive XRP</h4>
+                    <p>XRP is sent to your wallet within 24 hours. We'll email you a confirmation.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+        FOOTER
+        ========================================================== -->
+        <footer>
+            <span>© 2026 XRP Vault. All rights reserved.</span>
+            <div>
+                     <a href="/Terms&Conditions.html">Terms of service</a>
+                <a href="/privacy.html">Privacy Policy</a>
+                <a href="support.html">Support</a>
+                 <a href="/cookies.html">Cookie Policy</a>
+                  <a href="/Riskdisclaimer.html">Risk Disclaimer</a>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- ==========================================================
+    JAVASCRIPT
+    ========================================================== -->
+<script src="/java/index.js"></script>
+
+</body>
+</html>

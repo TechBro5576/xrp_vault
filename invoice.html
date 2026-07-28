@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XRP Vault – Payment Invoice</title>
+    <meta name="description" content="Review your XRP purchase invoice and complete payment with USDT." />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/invoice.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ==========================================================
+        NAVIGATION
+        ========================================================== -->
+        <nav>
+            <a href="index.html" class="logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0066ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" />
+                    <path d="M7 11V7a5 5 0 0110 0v4" stroke="currentColor" />
+                </svg>
+                <span class="logo-text">XRP<span class="logo-highlight">Vault</span></span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                 <li><a href="about.html">About-us</a></li>
+                <li><a href="how-it-works.html">How It Works</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="index.html#buy" class="nav-cta">Buy XRP</a></li>
+            </ul>
+        </nav>
+
+        <!-- ==========================================================
+        INVOICE
+        ========================================================== -->
+        <div class="invoice-wrapper">
+            <div class="invoice-card">
+
+                <!-- Invoice Header -->
+                <div class="invoice-header">
+                    <h2>🧾 Invoice</h2>
+                    <span class="invoice-number" id="invoiceNumber">#XRP-001</span>
+                </div>
+
+                <!-- Order Details -->
+                <div class="invoice-details">
+                    <div class="invoice-row">
+                        <span class="label">Date</span>
+                        <span class="value" id="invoiceDate">July 27, 2026</span>
+                    </div>
+                    <div class="invoice-row">
+                        <span class="label">Invoice To</span>
+                        <span class="value" id="invoiceEmail">user@example.com</span>
+                    </div>
+                    <div class="invoice-row">
+                        <span class="label">Description</span>
+                        <span class="value">XRP Purchase</span>
+                    </div>
+                    <div class="invoice-row">
+                        <span class="label">XRP Wallet Address</span>
+                        <span class="value" id="invoiceWallet">rMx...</span>
+                    </div>
+                </div>
+
+                <!-- Total -->
+                <div class="invoice-total">
+                    <span class="label">Total Amount Due</span>
+                    <span class="value" id="invoiceTotal">$100.00</span>
+                </div>
+
+                <!-- ==========================================================
+                PAYMENT SECTION
+                ========================================================== -->
+                <div class="payment-section">
+                    <h3>📤 Pay with USDT (BEP-20)</h3>
+                    <p class="sub">Send the exact amount of USDT to the wallet address below.</p>
+
+                    <!-- Wallet Address -->
+                    <div class="address-box" id="cryptoAddress">
+                0xD12F894d9D3d7F2789E73A31BBab66Ab9625D268
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="address-actions">
+                        <button class="copy-btn" onclick="copyAddress()">
+                            📋 Copy Address
+                        </button>
+                        <button class="wallet-btn" onclick="openTrustWallet()">
+                            📱 Open in Trust Wallet
+                        </button>
+                    </div>
+
+                    <!-- QR Code -->
+                    <div class="qr-container">
+                        <div class="qr-box">
+                            <img id="qrCodeImage" src="/image/code.jpeg" alt="QR Code" />
+                        </div>
+                    </div>
+                    <div class="qr-note">Scan with Trust Wallet to pay</div>
+                </div>
+
+                <!-- ==========================================================
+                WARNING BOX
+                ========================================================== -->
+                <div class="warning-box">
+                    <strong>⚠️ Important: Read Before Sending</strong><br />
+                    • Send <span class="highlight">USDT only</span>. Other cryptocurrencies will be lost.<br />
+                    • Use the <span class="highlight">BEP-20 (BSC) network</span>. Other networks are not supported.<br />
+                    • Double-check the wallet address. Crypto transactions are <strong>irreversible</strong>.<br />
+                    • We verify all payments manually before sending XRP.
+                </div>
+
+                <!-- ==========================================================
+                INFO BOX
+                ========================================================== -->
+                <div class="info-box">
+                    <strong>📧 We'll email you</strong> once your payment is confirmed and XRP is sent.<br />
+                    Delivery typically takes <span class="highlight">within 24 hours</span> after payment verification.<br /><br />
+                    <span style="font-size: 0.82rem; color: #64748b;">
+                        💡 Check your spam folder if you don't see our email.
+                    </span>
+                </div>
+
+                <!-- ==========================================================
+                FOOTER
+                ========================================================== -->
+                <div class="invoice-footer">
+                    🔒 Secured · XRP Vault · <a href="support.html">Need help?</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ==========================================================
+        FOOTER
+        ========================================================== -->
+        <footer>
+            <span>© 2026 XRP Vault. All rights reserved.</span>
+            <div>
+                     <a href="/Terms&Conditions.html">Terms of service</a>
+                <a href="/privacy.html">Privacy Policy</a>
+                <a href="support.html">Support</a>
+                 <a href="/cookies.html">Cookie Policy</a>
+                  <a href="/Riskdisclaimer.html">Risk Disclaimer</a>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- ==========================================================
+    JAVASCRIPT
+    ========================================================== -->
+ <script src="/java/invoice.js"></script>
+
+</body>
+</html>
